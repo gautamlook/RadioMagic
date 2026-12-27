@@ -11,34 +11,34 @@
 	"fbBanner": "1347594062243585_1347595122243479",
 	"fbfullAdsUnite": "1347594062243585_1347595408910117",
 	"fbNativeUnite": "1347594062243585_1347595678910090",
-      "domain": "https://gynaecocratic-null.000webhostapp.com",
+    "domain": "https://gynaecocratic-null.000webhostapp.com",
 	"CategoriesList": [{
 			"name": "Marathi Radio",
-			"url": "LatestRadio/Marathi/marathi_radio.json",
+			"url": "https://raw.githubusercontent.com/gautamlook/RadioMagic/refs/heads/main/MarathiRadio/marathi_radio.json",
 			"id": "1"
 			
 		},
 			   {
 			"name": "Bollywood",
-			"url": "LatestRadio/radio_stations_artist.json",
+			"url": "https://raw.githubusercontent.com/gautamlook/RadioMagic/refs/heads/main/MarathiRadio/radio_stations_artist.json",
 			"id": "2"
 			
 		},
           {
 			"name": "All India Radio",
-			"url": "LatestRadio/Telgu/telugu_all_india_radio.json",
+			"url": "https://raw.githubusercontent.com/gautamlook/RadioMagic/refs/heads/main/MarathiRadio/Telgu/telugu_all_india_radio.json",
 			"id": "3"
 			
 		},
 {
 			"name": "Devotional",
-			"url": "LatestRadio/devotional.json",
+			"url": "https://raw.githubusercontent.com/gautamlook/RadioMagic/refs/heads/main/MarathiRadio/devotional.json",
 			"id": "4"
 			
 		},
 {
 			"name": "Classics Radio",
-			"url": "LatestRadio/classics_radio.json",
+			"url": "https://raw.githubusercontent.com/gautamlook/RadioMagic/refs/heads/main/MarathiRadio/classics_radio.json",
 			"id": "5"
 			
 		}
