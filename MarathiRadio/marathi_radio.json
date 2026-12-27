@@ -37,3 +37,362 @@
   },
   {
     "logo": "http://tamilfmradios.com/images/karmaveervanifmbarshi.webp",
+    "name": "Karmaveer Wani Bashi",
+    "url": "https://centova32.instainternet.com/proxy/csnevvsl?mp=/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/radioramgiri.webp",
+    "name": "Radio Ramgiri",
+    "url": "https://cast3.asurahosting.com/proxy/futured4/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airpunefm.webp",
+    "name": "AIR Pune FM",
+    "url": "https://radio.wavespb.com/live/7b3a089ab67dcf3c/7b3a089ab67dcf3c.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/radiomanbhavan.webp",
+    "name": "Radio Manbhavan 90.8",
+    "url": "http://2radio.shoutcastservices.com:8600/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/smilefm.webp",
+    "name": "Radio Smile 90.8FM",
+    "url": "http://198.245.61.103:8113/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/radiosugar.webp",
+    "name": "Radio Sugar 90.8 FM",
+    "url": "https://streamasiahlscdn.atc-labs.com/radiosugar.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/parbhanifm.webp",
+    "name": "Parbhani 90.8 FM",
+    "url": "http://malta2044.startdedicated.com:8074/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/acharya90fm.webp",
+    "name": "Acharya 90 FM",
+    "url": "http://streamasiacdn.atc-labs.com/acharya90fmmum.aac",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/radiomantarang.webp",
+    "name": "Radio Mantarang",
+    "url": "https://2radio.shoutcastservices.com/proxy/mantarag/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/radiouday.webp",
+    "name": "Radio Uday",
+    "url": "https://streamasiahlscdn.atc-labs.com/radiouday.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/chanderiduniya.webp",
+    "name": "Radio Chanderi Duniya",
+    "url": "http://malta2044.startdedicated.com:8215/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/marathitarang.webp",
+    "name": "Marathi Tarang",
+    "url": "https://a4.asurahosting.com/hls/marathi_tarang/live.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airahmednagar.webp",
+    "name": "Ahilyanagar",
+    "url": "https://radio.wavespb.com/live/e52945b98fa63678/e52945b98fa63678.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airakola.webp",
+    "name": "Akola FM",
+    "url": "https://radio.wavespb.com/live/5dd27f81c839f0f5/5dd27f81c839f0f5.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_917014.webp",
+    "name": "Amravati FM",
+    "url": "https://radio.wavespb.com/live/662185c15bea296f/662185c15bea296f.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airaurangabad.webp",
+    "name": "Sambhaji Nagar FM",
+    "url": "https://radio.wavespb.com/live/0aa149c510dd74a3/0aa149c510dd74a3.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_341177.webp",
+    "name": "Beed FM",
+    "url": "https://radio.wavespb.com/live/3f62bdf39635ed61/3f62bdf39635ed61.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_119620.webp",
+    "name": "Chandrapur FM",
+    "url": "https://radio.wavespb.com/live/8469b942291df38f/8469b942291df38f.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_868166.webp",
+    "name": "Dhule FM",
+    "url": "https://radio.wavespb.com/live/c0040b54233d76a1/c0040b54233d76a1.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airjalgaon.webp",
+    "name": "Jalgaon FM",
+    "url": "https://radio.wavespb.com/live/bd41e24a31710397/bd41e24a31710397.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airkolhapur.webp",
+    "name": "Kolhapur FM",
+    "url": "https://radio.wavespb.com/live/7f050cef66718f7a/7f050cef66718f7a.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airmumbaiasmita.webp",
+    "name": "Asmita Vahini",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum04/air052_Auto.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_597242.webp",
+    "name": "Vividh Bharathi FM Mumbai",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum05/air053_Auto.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/sammumbai.webp",
+    "name": "Samvadita Mumbai",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum03/air051_Auto.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airnagpur.webp",
+    "name": "Nagpur FM",
+    "url": "https://radio.wavespb.com/live/84ad8273437552d7/84ad8273437552d7.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/air.webp",
+    "name": "Vividh Bharathi FM",
+    "url": "https://radio.wavespb.com/live/019f90c3d79daeb9/019f90c3d79daeb9.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/nanded.webp",
+    "name": "Nanded FM",
+    "url": "https://radio.wavespb.com/live/111df0bc650820de/111df0bc650820de.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_414066.webp",
+    "name": "Nasik FM",
+    "url": "https://radio.wavespb.com/live/810a1db2ef684745/810a1db2ef684745.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airosmanabad.webp",
+    "name": "Dharashiv FM",
+    "url": "https://radio.wavespb.com/live/9292ab34adae1d38/9292ab34adae1d38.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airparbhani.webp",
+    "name": "Parbhani FM",
+    "url": "https://radio.wavespb.com/live/825fdd17744384f5/825fdd17744384f5.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/air.webp",
+    "name": "Ratnagiri FM",
+    "url": "https://radio.wavespb.com/live/615b82703c7e8a4c/615b82703c7e8a4c.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_934689.webp",
+    "name": "Sindhudurg FM",
+    "url": "https://radio.wavespb.com/live/77aa8f10f47897a3/77aa8f10f47897a3.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airsangli.webp",
+    "name": "Sangli FM",
+    "url": "https://radio.wavespb.com/live/545fd5bb6cc5929b/545fd5bb6cc5929b.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airsatara.webp",
+    "name": "Satara FM",
+    "url": "https://radio.wavespb.com/live/6878cc031c86befd/6878cc031c86befd.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airsolapur.webp",
+    "name": "Solapur FM",
+    "url": "https://radio.wavespb.com/live/2792d5e06dbdc800/2792d5e06dbdc800.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/air.webp",
+    "name": "Yavatmal FM",
+    "url": "https://radio.wavespb.com/live/b8a30c8945577840/b8a30c8945577840.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/infinityfm.webp",
+    "name": "PCETS Infinity FM",
+    "url": "http://streamasiacdn.atc-labs.com/infinityradio.aac",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/ominiradio.webp",
+    "name": "Omini Radio 90.0 FM",
+    "url": "http://cast5.asurahosting.com/proxy/omni1/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/radionagar.webp",
+    "name": "Radio Nagar 90.4 FM",
+    "url": "http://198.245.61.103:8101/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "https://tamilfmradios.com/images/radiodeogiri.webp",
+    "name": "Radio Deogiri",
+    "url": "https://a7.asurahosting.com/listen/radio_deogiri/radio.mp3",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/radoshardabaramati.webp",
+    "name": "Radio Sharda",
+    "url": "https://digitalradio.co.in/hls/radio_sharada/aac_hifi.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/radioterna.webp",
+    "name": "Radio Terna 90.4",
+    "url": "https://d3nnirpr8obrl4.cloudfront.net/tpctradio.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/maayboli.webp",
+    "name": "Maayboli",
+    "url": "http://centova72.instainternet.com:8174/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/radiovishwas.webp",
+    "name": "Radio Vishwas 90.8",
+    "url": "http://streamasiacdn.atc-labs.com/radiovishwas.aac",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/mgmcommunityradio.webp",
+    "name": "MGM 90.8 FM",
+    "url": "http://dz1aqwz3bmbil.cloudfront.net/mgmradio.m3u8",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "https://tamilfmradios.com/images/cottancityakola.webp",
+    "name": "FM Radio 90.4 Cottan City Akola",
+    "url": "http://malta2044.startdedicated.com:8294/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "https://tamilfmradios.com/images/phulekrishivahini.webp",
+    "name": "Phule Krishi Vahini",
+    "url": "https://digitalradio.co.in:8020/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/radiompscguru.webp",
+    "name": "Radio MPSC Guru",
+    "url": "http://malta2044.startdedicated.com:8190/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/handofjesus.webp",
+    "name": "Hand of Jesus Marathi",
+    "url": "https://cast4.my-control-panel.com/proxy/hojmarathi/stream",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/jesuscomingfm.webp",
+    "name": "Jesus Coming Marathi",
+    "url": "http://live.jesuscomingfm.com:8602/;",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/bhaktisudha.webp",
+    "name": "Bhakti Sudha Radio",
+    "url": "https://stream.radiojar.com/cfqyfcspcv8uv",
+    "category": "Marathi Radios"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/divyavani.webp",
+    "name": "Divyavani Sanskrit Radio",
+    "url": "http://epsilon.shoutca.st:8070/autodj",
+    "category": "Marathi Radios"
+  },
+  {
+    "name": "Parbhani 90.8 FM",
+    "url": "http://85.25.185.202:8074/stream",
+    "category": "Marathi Radios",
+    "logo": "http://shortfilmsite.com/images/parbhanifm.jpg"
+  },
+  {
+    "name": "AIR Amravati",
+    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio151/playlist.m3u8",
+    "category": "Marathi Radios",
+    "logo": "http://shortfilmsite.com/images/amravati.jpg"
+  },
+  {
+    "name": "AIR Ratnagiri",
+    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio071/playlist.m3u8",
+    "category": "Marathi Radios",
+    "logo": "http://shortfilmsite.com/images/airratnagiri.jpg"
+  },
+  {
+    "name": "Espalier Radio",
+    "url": "http://malta2044.startdedicated.com:8259/stream",
+    "category": "Marathi Radios",
+    "logo": "http://shortfilmsite.com/images/espalierradio.jpg"
+  },
+  {
+    "name": "Jesus Coming FM Marathi",
+    "url": "http://live.jesuscomingfm.com:8602/;",
+    "category": "Marathi Radios",
+    "logo": "http://shortfilmsite.com/images/jesuscomingfm.jpg"
+  },
+  {
+    "name": "AIR Kolhapur",
+    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8",
+    "category": "Marathi Radios",
+    "logo": "http://shortfilmsite.com/images/airkolhapur.jpg"
+  },
+  {
+    "name": "AIR Nanded",
+    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio072/playlist.m3u8",
+    "category": "Marathi Radios",
+    "logo": "http://shortfilmsite.com/images/airnanded.jpg"
+  },
+  {
+    "name": "Radio Vishwas 90.8",
+    "url": "https://dgnlfn5aus0c6.cloudfront.net/radiovishwas.m3u8",
+    "category": "Marathi Radios",
+    "logo": "http://shortfilmsite.com/images/radiovishwas.jpg"
+  }
+]
