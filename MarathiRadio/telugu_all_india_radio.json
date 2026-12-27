@@ -1,1615 +1,1592 @@
-[ {
-    "name": "AIR Live News 24x7 Beta",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio002/hlspbaudio002_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/air-live.jpg",
-    "category": "All India Radios"
+[
+  {
+    "logo": "http://tamilfmradios.com/images/fm-rainbow.webp",
+    "name": "FM Rainbow Delhi",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi02/air002_Auto.m3u8",
+    "category": "All India Radio"
   },
   {
-    "name": "Raagam",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/raagam.jpg",
-    "category": "All India Radios"
+    "logo": "http://tamilfmradios.com/images/airnews.webp",
+    "name": "AIR News 24x7",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi01/air001_Auto.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/vividhbharathi.webp",
+    "name": "Vividh Bharati FM",
+    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airjodhpur.webp",
+    "name": "AIR Jodhpur",
+    "url": "https://radio.wavespb.com/live/520ec0fb4a9139a7/520ec0fb4a9139a7.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/fmgold.webp",
+    "name": "Delhi FM Gold",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi03/air003_Auto.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/aaradhana.webp",
+    "name": "AIR Aaradhana",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi05/air005_Auto.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airdelhiindraprastha.webp",
+    "name": "AIR Indraprastha Delhi ",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi06/air006_Auto.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/fmrainbowpatna.webp",
+    "name": "Patna FM Rainbow ",
+    "url": "https://radio.wavespb.com/live/cef8ad34fec1c9d9/cef8ad34fec1c9d9.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_624699.webp",
+    "name": "Vividh Bharati Delhi",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi04/air004_Auto.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/fmrainbowmumbai.webp",
+    "name": "Mumbai FM Rainbow ",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum02/air050_Auto.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/fmgold.webp",
+    "name": "Mumbai FM Gold",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum01/air049_Auto.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/fmrainbowlucknow.webp",
+    "name": "Lucknow FM Rainbow",
+    "url": "https://radio.wavespb.com/live/81c465a355a1ea65/81c465a355a1ea65.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/fmgoa.webp",
+    "name": "FM Rainbow Goa",
+    "url": "https://radio.wavespb.com/live/39dd51a3e97b19b1/39dd51a3e97b19b1.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images//RADIO_892562.webp",
+    "name": "VBS Panaji",
+    "url": "https://radio.wavespb.com/live/b81bbbde96b8e2b9/b81bbbde96b8e2b9.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airmhadei.webp",
+    "name": "Akashvani Mhadei Panaji",
+    "url": "https://radio.wavespb.com/live/029a89eb18474dbd/029a89eb18474dbd.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airlucknow.webp",
+    "name": "Lucknow",
+    "url": "https://radio.wavespb.com/live/75c01e54cb46ad29/75c01e54cb46ad29.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airmathura.webp",
+    "name": "Mathura",
+    "url": "https://radio.wavespb.com/live/5e42265becd8a816/5e42265becd8a816.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/fmrainbowranchi.webp",
+    "name": "Ranchi FM Rainbow ",
+    "url": "https://radio.wavespb.com/live/af6f533f997d4ae1/af6f533f997d4ae1.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airagra.webp",
+    "name": "Agra",
+    "url": "https://radio.wavespb.com/live/94e6de05aa9b04b0/94e6de05aa9b04b0.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_199064.webp",
+    "name": "Alwar",
+    "url": "https://radio.wavespb.com/live/67a9516c2ccd3fd5/67a9516c2ccd3fd5.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airbanswara.webp",
+    "name": "Banswara",
+    "url": "https://radio.wavespb.com/live/775687c68323aecb/775687c68323aecb.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_742300.webp",
+    "name": "Barmer AIR",
+    "url": "https://radio.wavespb.com/live/a19c91113515497c/a19c91113515497c.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airbikaner.webp",
+    "name": "Bikaner",
+    "url": "https://radio.wavespb.com/live/e2588cb0ff825cd9/e2588cb0ff825cd9.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airchittorgarh.webp",
+    "name": "Chittorgarh",
+    "url": "https://radio.wavespb.com/live/227618c9892db107/227618c9892db107.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_898927.webp",
+    "name": "Churu",
+    "url": "https://radio.wavespb.com/live/c6506b14b519d47c/c6506b14b519d47c.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airjaipur.webp",
+    "name": "Jaipur",
+    "url": "https://radio.wavespb.com/live/ad081b4086797344/ad081b4086797344.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_772066.webp",
+    "name": "Vividh Bharathi Jaipur",
+    "url": "https://radio.wavespb.com/live/72d34573791c739b/72d34573791c739b.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_391414.webp",
+    "name": "Jaisalmer",
+    "url": "https://radio.wavespb.com/live/54f9c9d68de4282b/54f9c9d68de4282b.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/srivijayapuram.webp",
+    "name": "AIR Port Blair",
+    "url": "https://radio.wavespb.com/live/dc9ff2a05098df5b/dc9ff2a05098df5b.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/vividhbharathi.webp",
+    "name": "Sri Vijaya puram Vividh Bharathi",
+    "url": "http://radio.wavespb.com/live/fbc6b60c0bdf0293/fbc6b60c0bdf0293.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_622484.webp",
+    "name": "Jhalawar FM",
+    "url": "https://radio.wavespb.com/live/fdba5613a31b678b/fdba5613a31b678b.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/fmjodhpur.webp",
+    "name": "Sun City FM Jodhpur",
+    "url": "https://radio.wavespb.com/live/23ae73f45ccdd42d/23ae73f45ccdd42d.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airkota.webp",
+    "name": "Kota",
+    "url": "https://radio.wavespb.com/live/b5004d73a5aa6787/b5004d73a5aa6787.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_156819.webp",
+    "name": "Mount Abu",
+    "url": "https://radio.wavespb.com/live/550cfb9bbee7b16d/550cfb9bbee7b16d.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_178497.webp",
+    "name": "Nagaur",
+    "url": "https://radio.wavespb.com/live/09cb9a0f39768901/09cb9a0f39768901.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airsawaimadhopur.webp",
+    "name": "Sawai Madhopur",
+    "url": "https://radio.wavespb.com/live/9f2c9cb132d3ae49/9f2c9cb132d3ae49.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airsuratgarh.webp",
+    "name": "Suratgarh",
+    "url": "https://radio.wavespb.com/live/1c07d04e88eb31c8/1c07d04e88eb31c8.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airudaipur.webp",
+    "name": "Udaipur AIR",
+    "url": "https://radio.wavespb.com/live/85190aca16096832/85190aca16096832.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airudaipurfmlakecity.webp",
+    "name": "Udaipur FM Lake City",
+    "url": "https://radio.wavespb.com/live/71d3cbef594e01a9/71d3cbef594e01a9.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/agartala.webp",
+    "name": "FM Ujjayanta Agartala",
+    "url": "https://radio.wavespb.com/live/d65912ef9829b8c9/d65912ef9829b8c9.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_332705.webp",
+    "name": "Agartala",
+    "url": "https://radio.wavespb.com/live/8e8696f98500ad60/8e8696f98500ad60.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airgorakhpur.webp",
+    "name": "Gorakhpur",
+    "url": "https://radio.wavespb.com/live/90f2250fec262bde/90f2250fec262bde.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airallahabad.webp",
+    "name": "Prayagraj",
+    "url": "https://radio.wavespb.com/live/7427fdb9d3f69c5d/7427fdb9d3f69c5d.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_850592.webp",
+    "name": "Rampur",
+    "url": "https://radio.wavespb.com/live/bc3b1ad27f1e2fda/bc3b1ad27f1e2fda.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airjhansi.webp",
+    "name": "Jhansi",
+    "url": "https://radio.wavespb.com/live/f8f027390a964141/f8f027390a964141.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_345394.webp",
+    "name": "Kanpur",
+    "url": "https://radio.wavespb.com/live/278ca8613f27411e/278ca8613f27411e.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/fmrainbowkanpur.webp",
+    "name": "Kanpur FM Rainbow",
+    "url": "https://radio.wavespb.com/live/c0df5324304ad39e/c0df5324304ad39e.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_645992.webp",
+    "name": "Darbhanga",
+    "url": "https://radio.wavespb.com/live/8e074285599ed45d/8e074285599ed45d.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airpatna.webp",
+    "name": "AIR Patna",
+    "url": "https://radio.wavespb.com/live/c398958b3874b441/c398958b3874b441.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_681982.webp",
+    "name": "Patna Vividh Bharathi",
+    "url": "https://radio.wavespb.com/live/e82b2584f0277bda/e82b2584f0277bda.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_763725.webp",
+    "name": "Purnia Bihar",
+    "url": "https://radio.wavespb.com/live/2d4feb204790b6e3/2d4feb204790b6e3.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_687132.webp",
+    "name": "Bhagalpur FM",
+    "url": "https://radio.wavespb.com/live/a8c78a8fe3ebebb9/a8c78a8fe3ebebb9.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_330465.webp",
+    "name": "Sasaram",
+    "url": "https://radio.wavespb.com/live/cd626d48acead509/cd626d48acead509.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airchandigarh.webp",
+    "name": "Chandigarh AIR",
+    "url": "https://radio.wavespb.com/live/db4a912ff7882d9d/db4a912ff7882d9d.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_920396.webp",
+    "name": "Ambikapur",
+    "url": "https://radio.wavespb.com/live/d212d057ad2d0fcb/d212d057ad2d0fcb.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_160779.webp",
+    "name": "Bilaspur",
+    "url": "https://radio.wavespb.com/live/10dd6162d75fb6a4/10dd6162d75fb6a4.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_320072.webp",
+    "name": "Jagdalpur",
+    "url": "https://radio.wavespb.com/live/aa855ed471f04f02/aa855ed471f04f02.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_477509.webp",
+    "name": "Raigarh",
+    "url": "https://radio.wavespb.com/live/23671ec22696bc20/23671ec22696bc20.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airraipur.webp",
+    "name": "Chhattisgarh",
+    "url": "https://radio.wavespb.com/live/5ed52a2deec8534e/5ed52a2deec8534e.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_130541.webp",
+    "name": "Raipur FM",
+    "url": "https://radio.wavespb.com/live/425403fbfe2280f4/425403fbfe2280f4.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_195570.webp",
+    "name": "Bareilly",
+    "url": "https://radio.wavespb.com/live/e323812d96d7881d/e323812d96d7881d.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_104096.webp",
+    "name": "Balaghat",
+    "url": "https://radio.wavespb.com/live/971411cf78525ddb/971411cf78525ddb.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_434247.webp",
+    "name": "Betul",
+    "url": "https://radio.wavespb.com/live/4cfe5f1045c8a0d9/4cfe5f1045c8a0d9.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/bhopal.webp",
+    "name": "Bhopal",
+    "url": "https://radio.wavespb.com/live/db4d6ae2847afb5e/db4d6ae2847afb5e.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_124534.webp",
+    "name": "Bhopal Vividh Bharathi",
+    "url": "https://radio.wavespb.com/live/f717aeec095b1dd3/f717aeec095b1dd3.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airchhatarpur.webp",
+    "name": "Chhatarpur",
+    "url": "https://radio.wavespb.com/live/f2085bd3baa1df6e/f2085bd3baa1df6e.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airchhindwara.webp",
+    "name": "Chhindwara",
+    "url": "https://radio.wavespb.com/live/cd036f6c29b7c386/cd036f6c29b7c386.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_741208.webp",
+    "name": "Guna FM",
+    "url": "https://radio.wavespb.com/live/e1d62b96207fe4b7/e1d62b96207fe4b7.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airgwalior.webp",
+    "name": "Gwalior",
+    "url": "https://radio.wavespb.com/live/4934ba16034cf481/4934ba16034cf481.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/indore.webp",
+    "name": "Indore",
+    "url": "https://radio.wavespb.com/live/da462cf24c40a65a/da462cf24c40a65a.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_624993.webp",
+    "name": "Indore Bharati",
+    "url": "https://radio.wavespb.com/live/69e63fd82c38e06a/69e63fd82c38e06a.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/jabalpur.webp",
+    "name": "Jabalpur",
+    "url": "https://radio.wavespb.com/live/ccb18878a5e0399a/ccb18878a5e0399a.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_339623.webp",
+    "name": "Jabalpur FM",
+    "url": "https://radio.wavespb.com/live/aacc7664f1a72d2b/aacc7664f1a72d2b.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_818549.webp",
+    "name": "Khandwa",
+    "url": "https://radio.wavespb.com/live/76260628792d0528/76260628792d0528.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_671538.webp",
+    "name": "Rewa",
+    "url": "https://radio.wavespb.com/live/f1fadabe736fb80d/f1fadabe736fb80d.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_918593.webp",
+    "name": "Sagar",
+    "url": "https://radio.wavespb.com/live/b60eae3df5a29197/b60eae3df5a29197.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airujjain.webp",
+    "name": "Ujjain",
+    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_567879.webp",
+    "name": "Shahdol",
+    "url": "https://radio.wavespb.com/live/0f046e291da2017b/0f046e291da2017b.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_147769.webp",
+    "name": "Shivpuri",
+    "url": "https://radio.wavespb.com/live/db8c03f2dcb2e896/db8c03f2dcb2e896.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_517789.webp",
+    "name": "Najibabad",
+    "url": "https://radio.wavespb.com/live/4aaa85cab056e9c1/4aaa85cab056e9c1.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_265912.webp",
+    "name": "Obra",
+    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio235/playlist.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airvaranasi.webp",
+    "name": "Varanasi",
+    "url": "https://radio.wavespb.com/live/43290b0b741fd08f/43290b0b741fd08f.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airdehradun.webp",
+    "name": "Dehradun AIR",
+    "url": "https://radio.wavespb.com/live/355939733d28e2e7/355939733d28e2e7.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_125539.webp",
+    "name": "Pauri",
+    "url": "https://radio.wavespb.com/live/101ea47cdd9c59df/101ea47cdd9c59df.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_199564.webp",
+    "name": "Almora",
+    "url": "https://radio.wavespb.com/live/38719309b3b91cdc/38719309b3b91cdc.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_477509.webp",
+    "name": "Air Raagam",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang04/air036_Auto.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_181135.webp",
+    "name": "Dharamshala",
+    "url": "https://radio.wavespb.com/live/c3ae5f110a14d3ba/c3ae5f110a14d3ba.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_881940.webp",
+    "name": "Jamshedpur",
+    "url": "https://radio.wavespb.com/live/c27e3dffec59b473/c27e3dffec59b473.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_842830.webp",
+    "name": "VBS Jamshedpur",
+    "url": "https://radio.wavespb.com/live/ce9c6a3206b624a7/ce9c6a3206b624a7.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airranchi.webp",
+    "name": "AIR Ranchi",
+    "url": "https://radio.wavespb.com/live/66b77f1dfee894bc/66b77f1dfee894bc.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/vbsranchi.webp",
+    "name": "Ranchi VBS",
+    "url": "https://radio.wavespb.com/live/d839e1ea3f3fd644/d839e1ea3f3fd644.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_336736.webp",
+    "name": "AIR Shimla",
+    "url": "https://radio.wavespb.com/live/0b6f48bb61b49957/0b6f48bb61b49957.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/shimla.webp",
+    "name": "Shimla FM",
+    "url": "https://radio.wavespb.com/live/66f234a8585d2fe0/66f234a8585d2fe0.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/airjammu.webp",
+    "name": "Jammu",
+    "url": "https://radio.wavespb.com/live/42c7dca503e95fec/42c7dca503e95fec.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/air.webp",
+    "name": "Poonch",
+    "url": "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_433421.webp",
+    "name": "Kathua",
+    "url": "https://radio.wavespb.com/live/b4173082e8f5e716/b4173082e8f5e716.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/radio-kashmir.webp",
+    "name": "Srinagar",
+    "url": "https://radio.wavespb.com/live/01e2be674a0543a6/01e2be674a0543a6.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_937767.webp",
+    "name": "Bhaderwah",
+    "url": "https://radio.wavespb.com/live/92100ec0c2058b1a/92100ec0c2058b1a.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_871753.webp",
+    "name": "Daltonganj",
+    "url": "https://radio.wavespb.com/live/d94a676236c31713/d94a676236c31713.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_972766.webp",
+    "name": "Hazaribagh",
+    "url": "https://radio.wavespb.com/live/db054b48293b8eb4/db054b48293b8eb4.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_458761.webp",
+    "name": "Itanagar",
+    "url": "https://radio.wavespb.com/live/174624e09dbdcdde/174624e09dbdcdde.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_505076.webp",
+    "name": "Shillong",
+    "url": "https://radio.wavespb.com/live/8d920d17847ba75e/8d920d17847ba75e.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_289258.webp",
+    "name": "NORTH EAST Shillong",
+    "url": "https://radio.wavespb.com/live/0ce240322bab1873/0ce240322bab1873.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_268715.webp",
+    "name": "FM Jongphi",
+    "url": "https://radio.wavespb.com/live/989abf4a5fee9240/989abf4a5fee9240.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_595144.webp",
+    "name": "Jowai",
+    "url": "https://radio.wavespb.com/live/56465e7d42632ff1/56465e7d42632ff1.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_500280.webp",
+    "name": "Tura",
+    "url": "https://radio.wavespb.com/live/a4c3a057df68d422/a4c3a057df68d422.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_236171.webp",
+    "name": "Lunglei",
+    "url": "https://radio.wavespb.com/live/3ab311dc7cdb60a1/3ab311dc7cdb60a1.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_410707.webp",
+    "name": "Leh",
+    "url": "https://radio.wavespb.com/live/f0dd9a4b04d3df3f/f0dd9a4b04d3df3f.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/allurdu.webp",
+    "name": "URDU ESD",
+    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio233/hlspbaudio23364kbps.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_247066.webp",
+    "name": "AIR Hamirpur",
+    "url": "https://radio.wavespb.com/live/51244bb8a94ec8ec/51244bb8a94ec8ec.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_389223.webp",
+    "name": "Kargil",
+    "url": "https://radio.wavespb.com/live/283b994f330d1e21/283b994f330d1e21.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/rohtak.webp",
+    "name": "Rohtak",
+    "url": "https://radio.wavespb.com/live/d617676f1e7ac0a1/d617676f1e7ac0a1.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_689198.webp",
+    "name": "Kurukshetra",
+    "url": "https://radio.wavespb.com/live/f71ea3f12ae3111c/f71ea3f12ae3111c.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_618853.webp",
+    "name": "Hissar",
+    "url": "https://radio.wavespb.com/live/d3f37eacc0dc6495/d3f37eacc0dc6495.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_599542.webp",
+    "name": "Aizawl Radio",
+    "url": "https://radio.wavespb.com/live/6893614bef61d497/6893614bef61d497.m3u8",
+    "category": "All India Radio"
+  },
+  {
+    "logo": "http://tamilfmradios.com/images/RADIO_461023.webp",
+    "name": "FM Zoawi Aizawl",
+    "url": "https://radio.wavespb.com/live/443b0a952fbbe057/443b0a952fbbe057.m3u8",
+    "category": "All India Radio"
   },
   {
     "name": "Vividh Bharati",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/vividh-bharati.jpg",
-    "category": "All India Radios"
+    "url": "https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/vividh-bharati.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR ESD DARI Transmission II",
-    "url": "http://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio232/hlspbaudio232_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_308665.jpg",
-    "category": "All India Radios"
+    "name": "Vividh Bharati Sri Vijayapuram",
+    "url": "https://radio.wavespb.com/live/fbc6b60c0bdf0293/fbc6b60c0bdf0293.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/VB_Sri_Vijayapuram.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR ESD PASHTO IInd Transmission",
-    "url": "http://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio244/hlspbaudio244_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_713714.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Anantapur",
+    "url": "https://radio.wavespb.com/live/3bcd83926d6c3cca/3bcd83926d6c3cca.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airanantapur.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Port Blair PC",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio038/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_230749.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Cuddapah (Kadapa)",
+    "url": "https://radio.wavespb.com/live/26ec521ec4f7c684/26ec521ec4f7c684.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/aircuddapah.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Anantapur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio054/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airanantapur.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kurnool",
+    "url": "https://radio.wavespb.com/live/57d77b93b7580e24/57d77b93b7580e24.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airkurnool.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Cuddapah (Kadapa)",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio018/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/aircuddapah.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Kurnool",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio052/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airkurnool.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Markapur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio039/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_789049.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Markapur",
+    "url": "https://radio.wavespb.com/live/b11784e3b37b7620/b11784e3b37b7620.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_789049.jpg",
+    "category": "All India Radio"
   },
   {
     "name": "Simhapuri FM Nellore",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio168/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_436373.jpg",
-    "category": "All India Radios"
+    "url": "https://radio.wavespb.com/live/8bc9175bb717c13b/8bc9175bb717c13b.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_436373.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Tirupati",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio144/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airtirupati.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Tirupati",
+    "url": "https://radio.wavespb.com/live/1119aa26b4e9f653/1119aa26b4e9f653.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airtirupati.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR ANDHRA PRADESH",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio175/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airvijayawada.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Andhra Pradesh",
+    "url": "https://radio.wavespb.com/live/2d38e3dcb8d4e0a4/2d38e3dcb8d4e0a4.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airvijayawada.jpg",
+    "category": "All India Radio"
   },
   {
     "name": "FM Rainbow Vijayawada",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio174/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/fmrainvijayawada.jpg",
-    "category": "All India Radios"
+    "url": "https://radio.wavespb.com/live/bad174fd7eac38d0/bad174fd7eac38d0.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/fmrainvijayawada.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "VB : TELUGU",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio176/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_792040.jpg",
-    "category": "All India Radios"
+    "name": "VB :Telugu Vijayawada",
+    "url": "https://radio.wavespb.com/live/0beac8e921bbfdbb/0beac8e921bbfdbb.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_792040.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Visakhapatnam",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio080/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airvisakhapc.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Visakhapatnam",
+    "url": "https://radio.wavespb.com/live/8362d532bd498fd0/8362d532bd498fd0.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airvisakhapc.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "Visakhapatnam FM Rainbow",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio081/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airvisakhafm.jpg",
-    "category": "All India Radios"
+    "name": "FM Rainbow Visakhapatnam ",
+    "url": "https://radio.wavespb.com/live/147314c8aedf4389/147314c8aedf4389.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airvisakhafm.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR ITANAGAR ARUN FM",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio234/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_131123.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Itanagar",
+    "url": "https://radio.wavespb.com/live/098c57a7f382c0d4/098c57a7f382c0d4.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_458761.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR ITANAGAR PC",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio277/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_458761.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Tezu",
+    "url": "https://radio.wavespb.com/live/7579db5ef9660a6e/7579db5ef9660a6e.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_237299.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR PASIGHAT",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio268/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_941772.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Dibrugarh",
+    "url": "https://radio.wavespb.com/live/6db6683f71f6df13/6db6683f71f6df13.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_499538.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR TAWANG",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio272/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_265072.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Diphu",
+    "url": "https://radio.wavespb.com/live/24092163948ab5d8/24092163948ab5d8.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_399279.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR TEZU",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio267/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_237299.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Guwahati Mahabahu",
+    "url": "https://radio.wavespb.com/live/d1712a1355f27abb/d1712a1355f27abb.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airassamese.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR DIBRUGARH",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio255/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_499538.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Guwahati Pragjyotishpur",
+    "url": "https://radio.wavespb.com/live/c8a130239e27ded0/c8a130239e27ded0.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_646762.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR DIPHU",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio271/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_399279.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Haflong",
+    "url": "https://radio.wavespb.com/live/0625378643a5d9ba/0625378643a5d9ba.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_226622.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Assamese",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio133/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/air-assamese.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Jorhat",
+    "url": "https://radio.wavespb.com/live/202fb3b9e2e3f6f1/202fb3b9e2e3f6f1.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_983621.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR GUWAHATI PRAGJYOTISHPUR",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio237/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_646762.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kokrajhar",
+    "url": "https://radio.wavespb.com/live/f6fa349221f25803/f6fa349221f25803.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/KOKRAJHAR.jpeg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR HAFLONG",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio258/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_226622.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Nagaon",
+    "url": "https://radio.wavespb.com/live/f2619d605f469c55/f2619d605f469c55.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_706896.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR JORHAT",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio261/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_983621.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Silchar",
+    "url": "https://radio.wavespb.com/live/389a55127e012f97/389a55127e012f97.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airsilchar.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR NAGAON",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio260/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_706896.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Tezpur",
+    "url": "https://radio.wavespb.com/live/9260e7a38d76ffda/9260e7a38d76ffda.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_797923.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Silchar",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio090/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airsilchar.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Daman",
+    "url": "https://radio.wavespb.com/live/c124a58382e75a46/c124a58382e75a46.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_294651.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR TEZPUR",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio270/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_797923.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Ahmedabad",
+    "url": "https://radio.wavespb.com/live/983903b6acb669f3/983903b6acb669f3.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_519561.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Bhagalpur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio292/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_687132.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Gujarati",
+    "url": "https://radio.wavespb.com/live/8a1bb2ca9d2a6741/8a1bb2ca9d2a6741.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/air-gujarati.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Darbhanga",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio160/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_645992.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Bhuj",
+    "url": "https://radio.wavespb.com/live/39f1810f00b8172a/39f1810f00b8172a.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/bhuj.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Patna",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio087/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airpatna.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Godhra",
+    "url": "https://radio.wavespb.com/live/3fa69e2c950b70e8/3fa69e2c950b70e8.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_568172.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR PATNA FM RAINBOW",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio252/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_384572.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Rajkot",
+    "url": "https://radio.wavespb.com/live/a70ba921067c93ce/a70ba921067c93ce.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airrajkot.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR PATNA VBS",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio251/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_681982.jpg",
-    "category": "All India Radios"
+    "name": "VBS Rajkot",
+    "url": "https://radio.wavespb.com/live/0387680fa6c6da33/0387680fa6c6da33.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_355425.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Purnia Bihar",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio147/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_763725.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Surat",
+    "url": "https://radio.wavespb.com/live/fc6ce69c53a3d739/fc6ce69c53a3d739.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airsurat.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Sasaram",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio075/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_330465.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Vadodara",
+    "url": "https://radio.wavespb.com/live/e1c63b2c2b58921f/e1c63b2c2b58921f.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airvadodara.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Chandigarh",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio111/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airchandigarh.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Ambikapur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio086/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_920396.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Bilaspur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio110/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_160779.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jagdalpur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio201/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_320072.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Raigarh",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio196/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_477509.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Raipur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio118/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airraipur.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "VBS RAIPUR ",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio279/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_130541.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR SARAIPALI",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio254/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_482516.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Daman",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio208/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_294651.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Delhi FM Gold",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio005_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/fm-gold.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Delhi FM Rainbow",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio004/hlspbaudio004_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/fm-rainbow.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Delhi Indraprastha",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio006/hlspbaudio006_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_435004.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Delhi Vividh Bharati",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio238/hlspbaudio238_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_624699.jpeg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Mhadei, Panaji",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio049/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airmhadei.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "FM Rainbow Goa",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio048/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/fmgoa.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "VBS PANAJI",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio280/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_892562.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Gujarati",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio135/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/air-gujarati.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "VBS Ahmedabad",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio037/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_519561.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR AHWA",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio236/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_483257.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Bhuj",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio195/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/bhuj.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Godhara",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio114/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_568172.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Himmatnagar",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio217/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_512587.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Rajkot",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio155/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airrajkot.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR RAJKOT VBS",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio156/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_355425.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Surat",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio186/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airsurat.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Vadodara",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio095/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airvadodara.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Hissar",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio185/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_618853.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Kurukshetra",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio213/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_689198.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Rohtak",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio188/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/rohtak.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Dharamshala",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio165/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_181135.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR HAMIRPUR FM",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio243/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_247066.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Shimla",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio042/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/shimla.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Shimla PC",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio043/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_336736.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR BHADERWAH",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio246/play.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_937767.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jammu",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio128/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airjammu.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Kathua",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio190/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_433421.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "All India Radio Srinagar",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio136/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/radio-kashmir.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Chaibasa",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio224/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_910297.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Daltonganj",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio202/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_871753.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Hazaribagh",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio197/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_972766.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jamshedpur PC",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio216/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_881940.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "VBS JAMSHEDPUR",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio266/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_842830.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Ranchi",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio199/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_135580.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR RANCHI RAINBOW ",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio253/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_415881.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR RANCHI VBS",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio250/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_285837.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Bellari",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio142/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_120851.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR KARNATAKA",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio030/hlspbaudio030_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airbangaluru.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Karnataka",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang01/air033_Auto.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airbangaluru.jpg",
+    "category": "All India Radio"
   },
   {
     "name": "Amrutvarshini",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio028/hlspbaudio028_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/amrutvarshini.jpg",
-    "category": "All India Radios"
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang05/air037_Auto.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/amrutvarshini.jpg",
+    "category": "All India Radio"
   },
   {
     "name": "Rainbow Kannada Kaamanbilu",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio027/hlspbaudio027_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/rainbowkan.jpg",
-    "category": "All India Radios"
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang02/air034_Auto.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/rainbowkan.jpg",
+    "category": "All India Radio"
   },
   {
     "name": "VB: KANNADA",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio026/hlspbaudio026_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/vbbang.jpg",
-    "category": "All India Radios"
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang03/air035_Auto.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/vbbang.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Bhadravati",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio211/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airbhadravati.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Bhadravati",
+    "url": "https://radio.wavespb.com/live/ad5b1f0e1fd2e000/ad5b1f0e1fd2e000.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airbhadravati.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Bijapur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio145/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_581147.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Bijapur",
+    "url": "https://radio.wavespb.com/live/8a8894314ac7be31/8a8894314ac7be31.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_581147.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Chitradurga",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio105/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airchitradurga.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Chitradurga",
+    "url": "https://radio.wavespb.com/live/c0b739e6443d99be/c0b739e6443d99be.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airchitradurga.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Dharwad",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio150/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_390506.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Dharwad",
+    "url": "https://radio.wavespb.com/live/449dcf0b33491e65/449dcf0b33491e65.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_390506.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Kalaburagi (Gulbarga)",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio015/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_797239.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kalaburagi (Gulbarga)",
+    "url": "https://radio.wavespb.com/live/9b085f63b2c25275/9b085f63b2c25275.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_797239.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Hassan",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio172/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airhassan.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Hassan",
+    "url": "https://radio.wavespb.com/live/9b1044084099f01c/9b1044084099f01c.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airhassan.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Hospet",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio184/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_998276.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Hospet",
+    "url": "https://radio.wavespb.com/live/113d144f4ecf1dd5/113d144f4ecf1dd5.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_998276.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Karwar",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio123/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_857926.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Karwar",
+    "url": "https://radio.wavespb.com/live/723ab703b250900f/723ab703b250900f.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_857926.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Mysuru",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio177/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/mysuru.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Mysuru",
+    "url": "https://radio.wavespb.com/live/9d18e57ddfb1d4b4/9d18e57ddfb1d4b4.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/mysuru.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Mangalore",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio073/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airmangalore.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Mangalore",
+    "url": "https://radio.wavespb.com/live/3c522579906d4dcb/3c522579906d4dcb.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airmangalore.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Madikeri",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio068/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_329609.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Madikeri",
+    "url": "https://radio.wavespb.com/live/5f58506ab7d090ec/5f58506ab7d090ec.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_329609.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Raichur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio198/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_919759.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Raichur",
+    "url": "https://radio.wavespb.com/live/e39bab8a1a843e9e/e39bab8a1a843e9e.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_919759.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Devikulam",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio214/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_996461.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Devikulam",
+    "url": "https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_996461.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Kannur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio173/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airkannur.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kannur",
+    "url": "https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airkannur.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Kochi",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio045/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airkochi.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kochi",
+    "url": "https://radio.wavespb.com/live/70400e7510e87cdf/70400e7510e87cdf.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airkochi.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Kochi FM Rainbow",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio044/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/kochirainbow.jpg",
-    "category": "All India Radios"
+    "name": "Rainbow Kochi",
+    "url": "https://radio.wavespb.com/live/7df6f2a8c3c4d33b/7df6f2a8c3c4d33b.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/kochirainbow.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Calicut",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio082/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/aircalicut.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Calicut",
+    "url": "https://radio.wavespb.com/live/8321393de70015fc/8321393de70015fc.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/aircalicut.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Kozhikode Real FM",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio083/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airkozhikoderealfm.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kozhikode Real FM",
+    "url": "https://radio.wavespb.com/live/b69c296065db7627/b69c296065db7627.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airkozhikoderealfm.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Manjeri",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio101/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airmanjeri.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Manjeri",
+    "url": "https://radio.wavespb.com/live/58390a2ed33cea4a/58390a2ed33cea4a.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airmanjeri.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Thrissur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio036/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airthrissur.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Thrissur",
+    "url": "https://radio.wavespb.com/live/f70fdeca437dc326/f70fdeca437dc326.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airthrissur.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR KERALA",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/malayalam.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kerala",
+    "url": "https://radio.wavespb.com/live/6ff13de7ea9b53d7/6ff13de7ea9b53d7.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/malayalam.jpg",
+    "category": "All India Radio"
   },
   {
     "name": "VB : MALAYALAM",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio229/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/fmananthapuri.jpg",
-    "category": "All India Radios"
+    "url": "https://radio.wavespb.com/live/ad3a8436a329e2d6/ad3a8436a329e2d6.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/fmananthapuri.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Kargil",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio066/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_389223.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kavaratti",
+    "url": "https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_387716.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Leh",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio223/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_410707.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Ujjain",
+    "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/Akashvani_Ujjain.jpeg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Kavaratti",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio189/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_387716.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Ahilyanagar",
+    "url": "https://radio.wavespb.com/live/e52945b98fa63678/e52945b98fa63678.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airahmednagar.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Balaghat",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio091/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_104096.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Akola",
+    "url": "https://radio.wavespb.com/live/5dd27f81c839f0f5/5dd27f81c839f0f5.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airakola.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Betul",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio108/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_434247.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Amravati (MAH)",
+    "url": "https://radio.wavespb.com/live/662185c15bea296f/662185c15bea296f.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_917014.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Bhopal",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio146/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/bhopal.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Chhatrapati Sambhaji Nagar",
+    "url": "https://radio.wavespb.com/live/0aa149c510dd74a3/0aa149c510dd74a3.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airaurangabad.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR_VBS_BHOPAL",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio248/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_124534.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Beed",
+    "url": "https://radio.wavespb.com/live/3f62bdf39635ed61/3f62bdf39635ed61.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_341177.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Chhatarpur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio104/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airchhatarpur.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Chandrapur",
+    "url": "https://radio.wavespb.com/live/8469b942291df38f/8469b942291df38f.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_119620.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Chhindwara",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio113/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airchhindwara.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Dhule",
+    "url": "https://radio.wavespb.com/live/c0040b54233d76a1/c0040b54233d76a1.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_868166.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Guna",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio115/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_741208.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Jalgaon",
+    "url": "https://radio.wavespb.com/live/bd41e24a31710397/bd41e24a31710397.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airjalgaon.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Gwalior",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio205/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airgwalior.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kolhapur",
+    "url": "https://radio.wavespb.com/live/7f050cef66718f7a/7f050cef66718f7a.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airkolhapur.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Indore",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio212/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/indore.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR INDORE VBS",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio241/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_624993.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jabalpur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio167/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/jabalpur.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR JABALPUR FM",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio240/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_339623.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Khandwa",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio143/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_818549.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Rewa",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio225/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_671538.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Sagar",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio204/play.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_918593.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Shahdol",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio228/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_567879.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Shivpuri",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio171/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_147769.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Ahmednagar",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio019/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airahmednagar.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Akola",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio178/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airakola.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Amravati (MAH)",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio151/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_917014.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Aurangabad",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio065/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airaurangabad.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Beed",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio077/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_341177.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Chandrapur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio074/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_119620.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Dhule",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio079/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_868166.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jalgaon",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio096/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airjalgaon.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Kolhapur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airkolhapur.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Marathi Mumbai Asmita",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio010/hlspbaudio010_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airmumbaiasmita.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR MUMBAI VBS",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_597242.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "FM Gold Mumbai",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio007/hlspbaudio007_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/goldmumbai.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "FM Rainbow Mumbai",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio008/hlspbaudio008_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/rainmumbai.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Marathi Mumbai Asmita",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum04/air052_Auto.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airmumbaiasmita.jpg",
+    "category": "All India Radio"
   },
   {
     "name": "Samvadita Mumbai",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio009/hlspbaudio009_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/sammumbai.jpg",
-    "category": "All India Radios"
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum03/air051_Auto.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/sammumbai.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Nagpur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio069/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airnagpur.jpg",
-    "category": "All India Radios"
+    "name": "VBS Mumbai",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum05/air053_Auto.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_597242.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Nagpur VBS",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio070/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_811388.jpg",
-    "category": "All India Radios"
+    "name": " VBS Nagpur",
+    "url": "https://radio.wavespb.com/live/019f90c3d79daeb9/019f90c3d79daeb9.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_811388.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Nanded",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio072/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airnanded.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Nagpur",
+    "url": "https://radio.wavespb.com/live/84ad8273437552d7/84ad8273437552d7.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airnagpur.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Nasik",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio035/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_414066.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Nanded",
+    "url": "https://radio.wavespb.com/live/111df0bc650820de/111df0bc650820de.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airnanded.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Osmanabad",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio132/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airosmanabad.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Nasik",
+    "url": "https://radio.wavespb.com/live/810a1db2ef684745/810a1db2ef684745.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_414066.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Parbhani",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio085/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airparbhani.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Dharashiv",
+    "url": "https://radio.wavespb.com/live/9292ab34adae1d38/9292ab34adae1d38.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airosmanabad.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Pune",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio012/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airpune.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Parbhani",
+    "url": "https://radio.wavespb.com/live/825fdd17744384f5/825fdd17744384f5.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airparbhani.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Pune FM",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio013/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airpunefm.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Pune",
+    "url": "https://radio.wavespb.com/live/39d650ca0476a1fe/39d650ca0476a1fe.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airpune.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Ratnagiri",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio071/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airratnagiri.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Pune FM",
+    "url": "https://radio.wavespb.com/live/7b3a089ab67dcf3c/7b3a089ab67dcf3c.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airpunefm.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Sindhudurg",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio219/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_934689.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Ratnagiri",
+    "url": "https://radio.wavespb.com/live/615b82703c7e8a4c/615b82703c7e8a4c.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airratnagiri.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Sangli",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio106/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airsangli.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Sindhudurg",
+    "url": "https://radio.wavespb.com/live/77aa8f10f47897a3/77aa8f10f47897a3.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_934689.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Satara",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio076/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airsatara.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Sangli",
+    "url": "https://radio.wavespb.com/live/545fd5bb6cc5929b/545fd5bb6cc5929b.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airsangli.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Solapur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio093/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airsolapur.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Satara",
+    "url": "https://radio.wavespb.com/live/6878cc031c86befd/6878cc031c86befd.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airsatara.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Yavatmal",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio109/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_795221.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Solapur",
+    "url": "https://radio.wavespb.com/live/2792d5e06dbdc800/2792d5e06dbdc800.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airsolapur.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR CHURACHANDPUR",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio273/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_469489.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Yavatmal",
+    "url": "https://radio.wavespb.com/live/b8a30c8945577840/b8a30c8945577840.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_795221.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Imphal Kangla",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio209/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_563170.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Churachandpur",
+    "url": "https://radio.wavespb.com/live/1b5f328e785c8cf2/1b5f328e785c8cf2.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_469489.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Imphal Sangai",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio210/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_711553.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Imphal Sangai",
+    "url": "https://radio.wavespb.com/live/405d96a245accd64/405d96a245accd64.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_999075.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Jowai",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio265/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_595144.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR_SHILLONG",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio161/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_505076.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "FM JONGPHI SHILLONG",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio264/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_268715.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "North-Eastern Livestream",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio249/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_289258.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR TURA",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio259/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_500280.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Aizawl",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio221/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_599542.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "FM ZOAWI",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio242/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_461023.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR LUNGLEI",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio269/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_236171.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Mokokchung",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio263/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_927073.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR KOHIMA PC",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio274/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_125467.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kohima",
+    "url": "https://radio.wavespb.com/live/fff99886b825e2ae/fff99886b825e2ae.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_125467.jpg",
+    "category": "All India Radio"
   },
   {
     "name": "FM Tragopan Kohima",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio220/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airkohima.jpg",
-    "category": "All India Radios"
+    "url": "https://radio.wavespb.com/live/f5861f9687811aae/f5861f9687811aae.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airkohima.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "Air Baripada",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio158/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_705237.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Berhampur",
+    "url": "https://radio.wavespb.com/live/9ff9e2581893d28d/9ff9e2581893d28d.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_339598.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Berhampur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio180/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_339598.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Bhawanipatna",
+    "url": "https://radio.wavespb.com/live/01249e3a4e4625bf/01249e3a4e4625bf.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_111466.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Bhawanipatna",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio120/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_111466.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Balangir",
+    "url": "https://radio.wavespb.com/live/6a8a1c15dc441c4e/6a8a1c15dc441c4e.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_116831.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Balangir",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio187/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_116831.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Cuttack",
+    "url": "https://radio.wavespb.com/live/fbcc67ea837b6ea7/fbcc67ea837b6ea7.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/air-odia.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Cuttack FM Rainbow",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio102/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_356417.jpg",
-    "category": "All India Radios"
+    "name": "FM Rainbow Cuttack ",
+    "url": "https://radio.wavespb.com/live/e0ad71c249a45867/e0ad71c249a45867.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_356417.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Cuttack VBS",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio103/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_289011.jpg",
-    "category": "All India Radios"
+    "name": "VBS Cuttack ",
+    "url": "https://radio.wavespb.com/live/cde7bdd265f54e70/cde7bdd265f54e70.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_289011.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Odia",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio137/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/air-odia.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jeypore",
+    "name": "Akashvani Jeypore",
     "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio112/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_413790.jpg",
-    "category": "All India Radios"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_413790.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR JORANDA",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio256/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_980324.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Joranda",
+    "url": "https://radio.wavespb.com/live/3191cc8afa1d559b/3191cc8afa1d559b.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_980324.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Keonjhar",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio166/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_471603.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Keonjhar",
+    "url": "https://radio.wavespb.com/live/e1afe27f9ccb5046/e1afe27f9ccb5046.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_471603.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Puri FM",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio100/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airpurifm.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Puri FM",
+    "url": "https://radio.wavespb.com/live/82893b35c7d1fa49/82893b35c7d1fa49.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airpurifm.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Rourkela",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio215/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_120416.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Rourkela",
+    "url": "https://radio.wavespb.com/live/6f4b24b6ac501e88/6f4b24b6ac501e88.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_120416.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Mahanadi Sambalpur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio182/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_945118.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Mahanadi Sambalpur",
+    "url": "https://radio.wavespb.com/live/a6aee9a607d6b17a/a6aee9a607d6b17a.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_945118.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Sambalpur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio181/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_110301.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Karaikal",
+    "url": "https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_850420.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Karaikal",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio050/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_850420.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Puducherry ",
+    "url": "https://radio.wavespb.com/live/6b93ba50696fddcd/6b93ba50696fddcd.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_330207.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Puducherry PC",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio097/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_330207.jpg",
-    "category": "All India Radios"
+    "name": "FM Rainbow Puducherry ",
+    "url": "https://radio.wavespb.com/live/0e2a3509c6d25e11/0e2a3509c6d25e11.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_224333.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Puducherry Rainbow",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio098/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_224333.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Bhatinda",
+    "url": "https://radio.wavespb.com/live/8651d3d0c2021750/8651d3d0c2021750.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_283995.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Bhatinda",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio117/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_283995.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Punjabi",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/air-punjabi.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Punjabi",
+    "url": "https://radio.wavespb.com/live/5adc4acbbdd1f6cf/5adc4acbbdd1f6cf.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/air-punjabi.jpg",
+    "category": "All India Radio"
   },
   {
     "name": "FM Rainbow Jalandhar",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio134/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_667521.jpg",
-    "category": "All India Radios"
+    "url": "https://radio.wavespb.com/live/027744169f5fad66/027744169f5fad66.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_667521.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Patiala",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio163/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airpatiala.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Ludhiana",
+    "url": "https://radio.wavespb.com/live/1a7150879f9e362c/1a7150879f9e362c.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/Ludhiana.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Alwar",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio153/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_199064.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Patiala",
+    "url": "https://radio.wavespb.com/live/8d1636496b33c77e/8d1636496b33c77e.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airpatiala.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Banswara",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio014/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airbanswara.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kotputli",
+    "url": "https://radio.wavespb.com/live/db62c9a589f741ac/db62c9a589f741ac.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/KOTPUTLI.webp",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Barmer",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio200/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_742300.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Gangtok",
+    "url": "https://radio.wavespb.com/live/a2fa73a479445b3d/a2fa73a479445b3d.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_770774.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Bikaner",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio053/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airbikaner.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Chittorgarh",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio060/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airchittorgarh.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Churu",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio226/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_898927.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jaipur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio192/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airjaipur.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jaipur VBS",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio193/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_772066.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jaisalmer",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio206/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_391414.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jhalawar",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio157/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_622484.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jodhpur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio088/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airjodhpur.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jodhpur Sun City FM",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio089/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/fmjodhpur.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Kota",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio084/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airkota.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Mount Abu",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio159/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_156819.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Nagaur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio170/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_178497.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Sawai Madhopur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio119/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airsawaimadhopur.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Suratgarh",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio064/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airsuratgarh.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Udaipur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio148/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airudaipur.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Udaipur FM Lake CIty",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio149/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airudaipurfmlakecity.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Gangtok",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio227/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_770774.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR CHENNAI FM GOLD",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_121071.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR CHENNAI RAINBOW",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_327320.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR TAMIL NADU",
+    "name": "Akashvani Tamil Nadu",
     "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio025/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/air-tamil.jpg",
-    "category": "All India Radios"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/air-tamil.jpg",
+    "category": "All India Radio"
+  },
+  {
+    "name": "FM Gold Chennai",
+    "url": "https://radio.wavespb.com/live/84ad819b3f45dc08/84ad819b3f45dc08.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_121071.jpg",
+    "category": "All India Radio"
+  },
+  {
+    "name": "FM Rainbow Chennai",
+    "url": "https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_327320.jpg",
+    "category": "All India Radio"
   },
   {
     "name": "VB: TAMIL",
     "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_361667.jpg",
-    "category": "All India Radios"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_361667.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Coimbatore",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio016/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/aircoimbatore.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Coimbatore",
+    "url": "https://radio.wavespb.com/live/a6eec8ec7d6ee49d/a6eec8ec7d6ee49d.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/aircoimbatore.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Coimbatore FM Rainbow",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio017/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/aircoimbatorefmrainbow.jpg",
-    "category": "All India Radios"
+    "name": "FM Rainbow Coimbatore ",
+    "url": "https://radio.wavespb.com/live/3622d8d5aa1809b2/3622d8d5aa1809b2.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/aircoimbatorefmrainbow.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Dharmapuri",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio078/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_431421.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Dharmapuri",
+    "url": "https://radio.wavespb.com/live/36378083c1be092b/36378083c1be092b.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_431421.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Kodaikanal",
+    "name": "Akashvani Kodaikanal",
     "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio051/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airkodaikanal.jpg",
-    "category": "All India Radios"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airkodaikanal.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Madurai",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio126/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airmadurai.jpg",
-    "category": "All India Radios"
+    "name": "Madurai FM",
+    "url": "https://radio.wavespb.com/live/f910c4cf0415b953/f910c4cf0415b953.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airmadurai.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Madurai PC",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio127/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_503678.jpg",
-    "category": "All India Radios"
+    "name": "Madurai PC",
+    "url": "https://radio.wavespb.com/live/5c28fdbb318c1f13/5c28fdbb318c1f13.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_503678.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "Nagercoil Kumari FM",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio129/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/nagercoilkumarifm.jpg",
-    "category": "All India Radios"
+    "name": "FM Nagercoil Kumari ",
+    "url": "https://radio.wavespb.com/live/10c64309264eb009/10c64309264eb009.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/nagercoilkumarifm.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Ooty",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio207/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airooty.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Ooty",
+    "url": "https://radio.wavespb.com/live/e2ac3971fdada7d1/e2ac3971fdada7d1.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airooty.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Tiruchirapalli PC",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio041/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_763368.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Tiruchirapalli ",
+    "url": "https://radio.wavespb.com/live/bd8f073da8cde368/bd8f073da8cde368.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_763368.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Tiruchirappalli FM",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio040/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airtiruchirappallifm.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Tiruchirappalli FM",
+    "url": "https://radio.wavespb.com/live/340834aaac8e1081/340834aaac8e1081.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airtiruchirappallifm.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR TIRUNELVELI PC",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio061/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airtirunelveli.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Tirunelveli",
+    "url": "https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airtirunelveli.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Tirunelveli Rainbow",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio062/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_405676.jpg",
-    "category": "All India Radios"
+    "name": "FM RainbowTirunelveli ",
+    "url": "https://radio.wavespb.com/live/a8b9f00a52568fbd/a8b9f00a52568fbd.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_405676.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Tuticorin",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio121/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_750850.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Adilabad",
+    "url": "https://radio.wavespb.com/live/e47c5f0cec4af335/e47c5f0cec4af335.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/adilabad.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Adilabad",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio218/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/adilabad.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Telangana",
+    "url": "https://radio.wavespb.com/live/1c701f7b70df2568/1c701f7b70df2568.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_705851.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Hyderabad FM Rainbow",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio031/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_212042.jpg",
-    "category": "All India Radios"
+    "name": "FM Rainbow Hyderabad ",
+    "url": "https://radio.wavespb.com/live/3a02c5c035815bb9/3a02c5c035815bb9.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_212042.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR TELANGANA",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio032/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_705851.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "VB :TELUGU",
+    "name": "VB :Telugu Hyderabad",
     "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio034/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_444750.jpg",
-    "category": "All India Radios"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_444750.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Kothagudem",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio116/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_509111.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Nizamabad",
+    "url": "https://radio.wavespb.com/live/5d9989b5189a8f4a/5d9989b5189a8f4a.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_187368.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Nizamabad",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio222/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_187368.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Warangal",
+    "url": "https://radio.wavespb.com/live/deae7120a205bfff/deae7120a205bfff.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airwarangal.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Warangal",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio154/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airwarangal.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Belonia",
+    "url": "https://radio.wavespb.com/live/00ff79c493fe8353/00ff79c493fe8353.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_736495.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Agartala FM Ujjayanta",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio130/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_332705.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kailashahar",
+    "url": "https://radio.wavespb.com/live/c84f390b94a07703/c84f390b94a07703.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_237652.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Agartala PC",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio131/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_690649.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Bangla",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi10/air010_Auto.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/air-bangla.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR BELONIA",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio257/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_736495.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR KAILASHAHAR",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio276/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_237652.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Agra",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio059/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airagra.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Prayagraj",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio125/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airallahabad.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Bareilly",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio124/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_195570.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Ayodhya",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio152/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_921956.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Gorakhpur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio203/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airgorakhpur.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Jhansi",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio099/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airjhansi.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Kanpur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio194/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_345394.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Lucknow",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio046/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airlucknow.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Mathura",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio067/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airmathura.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Najibabad",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio162/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_517789.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Obra",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio235/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_265912.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Rampur",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio179/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_850592.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Varanasi",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio094/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airvaranasi.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "FM Rainbow Lucknow",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio047/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_188882.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Almora",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio122/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_199564.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Dehradun",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio191/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airdehradun.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Pauri",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio107/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_125539.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Bangla",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio137/hlspbaudio137_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/air-bangla.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Kolkata FM Gold",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio057/hlspbaudio057_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airkolkatafmgold.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Kolkata FM Rainbow",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio058/hlspbaudio058_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/airkolkatafmrainbow.jpg",
-    "category": "All India Radios"
-  },
-  {
-    "name": "AIR Kolkata Geetanjali",
+    "name": "Akashvani Kolkata Geetanjali",
     "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio055/hlspbaudio055_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_817824.jpg",
-    "category": "All India Radios"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_817824.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Kolkata Sanchayita",
+    "name": "Akashvani Kolkata Sanchayita",
     "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio056/hlspbaudio056_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_480353.jpg",
-    "category": "All India Radios"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_480353.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "VBS KOLKATA",
+    "name": "FM Gold Kolkata ",
+    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio057/hlspbaudio057_Auto.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airkolkatafmgold.jpg",
+    "category": "All India Radio"
+  },
+  {
+    "name": "FM Rainbow Kolkata ",
+    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio058/hlspbaudio058_Auto.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airkolkatafmrainbow.jpg",
+    "category": "All India Radio"
+  },
+  {
+    "name": "VBS Kolkata",
     "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio275/hlspbaudio275_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_258910.jpg",
-    "category": "All India Radios"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_258910.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Kurseong",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio183/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_319202.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Kurseong",
+    "url": "https://radio.wavespb.com/live/1f781b48497e67d3/1f781b48497e67d3.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_319202.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Murshidabad",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio169/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_565906.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Murshidabad",
+    "url": "https://radio.wavespb.com/live/47a45f818dd9203b/47a45f818dd9203b.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_565906.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR SHANTINIKETAN",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio247/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_121090.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Shantiniketan",
+    "url": "https://radio.wavespb.com/live/66249dfecaf80241/66249dfecaf80241.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_121090.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR MAITREE",
+    "name": "Akashvani Maitree",
     "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio245/hlspbaudio245_Auto.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_895638.jpg",
-    "category": "All India Radios"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_895638.jpg",
+    "category": "All India Radio"
   },
   {
-    "name": "AIR Siliguri",
-    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio164/playlist.m3u8",
-    "logo": "http://prasarbharati.org/pb/images/RADIO_229808.jpg",
-    "category": "All India Radios"
+    "name": "Akashvani Siliguri",
+    "url": "https://radio.wavespb.com/live/165856ba98ca031a/165856ba98ca031a.m3u8",
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_229808.jpg",
+    "category": "All India Radio"
   }
 ]
