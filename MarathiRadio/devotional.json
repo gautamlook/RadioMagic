@@ -1,4 +1,16 @@
 [
+    {
+    "logo": "http://tamilfmradios.com/images/krishna.webp",
+    "name": "Krishna Radio",
+    "url": "http://millenniumhits.out.airtime.pro:8000/millenniumhits_a",
+    "category": "Bhakthi Radios"
+  },
+    {
+    "logo": "https://radionindia.in/admin/images/18664_category.png",
+    "name": "Bhakti World - Bhagavad Gita",
+    "url": "https://stream.zeno.fm/ijklcild1wrtv",
+    "category": "Bhakthi Radios"
+  },
   {
     "logo": "http://tamilfmradios.com/images/aaradhana.webp",
     "name": "Air Aaradhana",
@@ -21,12 +33,6 @@
     "logo": "http://tamilfmradios.com/images/tgfradio.webp",
     "name": "TGF Radio",
     "url": "https://centova32.instainternet.com/proxy/tejgyan?mp=/stream",
-    "category": "Bhakthi Radios"
-  },
-  {
-    "logo": "http://tamilfmradios.com/images/krishna.webp",
-    "name": "Krishna Radio",
-    "url": "http://millenniumhits.out.airtime.pro:8000/millenniumhits_a",
     "category": "Bhakthi Radios"
   },
   {
