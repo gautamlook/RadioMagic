@@ -1,5 +1,11 @@
 [
     {
+    "logo": "https://onlineradiofm.in/assets/image/radio/180/nonstophindi.webp",
+    "name": "Non Stop Hindi Radio",
+    "url": "https://s5.voscast.com:8216/stream",
+    "category": "Hindi FM Radios"
+  },
+    {
     "logo": "https://onlineradiofm.in/assets/image/radio/180/bollywooddilse.webp",
     "name": "Bollywood Dil Se",
     "url": "https://stream.zeno.fm/143d7gty24zuv",
