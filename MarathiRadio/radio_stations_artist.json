@@ -5,28 +5,22 @@
     "url": "https://stream.zeno.fm/143d7gty24zuv",
     "category": "Hindi FM Radios"
   },
-   {
-    "logo": "https://onlineradiofm.in/assets/image/radio/180/Hungama-best-of-glazal.jpg",
-    "name": "Best of Ghazals",
-    "url": "https://server.mixify.in:8010/radio.mp3?type=http&nocache=15412/;stream/1",
-    "category": "Hindi FM Radios"
-  },
   {
     "logo": "https://onlineradiofm.in/assets/image/radio/180/Hungama-Dance-Masti-International.jpg",
     "name": "Dance Masti International",
-    "url": "http://103.16.47.70:9222/",
+    "url": "https://drive.uber.radio/uber-app/bollywooddance/icecast.audio",
     "category": "Hindi FM Radios"
   },
   {
     "logo": "https://onlineradiofm.in/assets/image/radio/180/hot-now-bollywood.webp",
     "name": "Hot now Bollywood",
-    "url": "http://103.16.47.70:7222/",
+    "url": "https://2.mystreaming.net/uber/bollywoodnow/icecast.audio",
     "category": "Hindi FM Radios"
   },
    {
     "logo": "https://onlineradiofm.in/assets/image/radio/180/hot-now-punjabi.webp",
     "name": "Punjabi Hits",
-    "url": "http://103.16.47.70:9888/",
+    "url": "https://s8.voscast.com:7021/stream",
     "category": "Hindi FM Radios"
   },{
     "logo": "https://onlineradiofm.in/assets/image/radio/180/Evergreen-Bollywood.webp",
