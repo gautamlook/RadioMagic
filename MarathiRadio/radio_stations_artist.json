@@ -1,4 +1,45 @@
 [
+    {
+    "logo": "https://onlineradiofm.in/assets/image/radio/180/bollywooddilse.webp",
+    "name": "Bollywood Dil Se",
+    "url": "https://stream.zeno.fm/143d7gty24zuv",
+    "category": "Hindi FM Radios"
+  },
+   {
+    "logo": "https://onlineradiofm.in/assets/image/radio/180/Hungama-best-of-glazal.jpg",
+    "name": "Best of Ghazals",
+    "url": "https://server.mixify.in:8010/radio.mp3?type=http&nocache=15412/;stream/1",
+    "category": "Hindi FM Radios"
+  },
+  {
+    "logo": "https://onlineradiofm.in/assets/image/radio/180/Hungama-Dance-Masti-International.jpg",
+    "name": "Dance Masti International",
+    "url": "http://103.16.47.70:9222/",
+    "category": "Hindi FM Radios"
+  },
+  {
+    "logo": "https://onlineradiofm.in/assets/image/radio/180/hot-now-bollywood.webp",
+    "name": "Hot now Bollywood",
+    "url": "http://103.16.47.70:7222/",
+    "category": "Hindi FM Radios"
+  },
+   {
+    "logo": "https://onlineradiofm.in/assets/image/radio/180/hot-now-punjabi.webp",
+    "name": "Punjabi Hits",
+    "url": "http://103.16.47.70:9888/",
+    "category": "Hindi FM Radios"
+  },{
+    "logo": "https://onlineradiofm.in/assets/image/radio/180/Evergreen-Bollywood.webp",
+    "name": "Evergreen Bollywood",
+    "url": "https://server.mixify.in:8010/radio.mp3",
+    "category": "Hindi FM Radios"
+  },
+  {
+    "logo": "https://onlineradiofm.in/assets/image/radio/180/Hungama90sOnceAgain.webp",
+    "name": "90s Once Again",
+    "url": "https://stream.zeno.fm/rm4i9pdex3cuv",
+    "category": "Hindi FM Radios"
+  },
   {
     "logo": "https://tamilfmradios.com/images/mirchi1024.webp",
     "name": "Mirchi 1024",
